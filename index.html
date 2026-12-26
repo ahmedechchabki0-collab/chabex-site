@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chabex — Assistant WhatsApp IA en Darija 24/7</title>
+  <meta name="description" content="Automatisez vos ventes WhatsApp en Darija (texte & vocaux) et enregistrez vos commandes 24/7 en moins de 2 minutes." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #09090b;
+      color: #fafafa;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .grid-bg {
+      background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-white selection:text-black">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full z-50 border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-white text-black font-display font-bold flex items-center justify-center text-lg tracking-tighter">
+          CX
+        </div>
+        <span class="font-display font-bold text-xl tracking-tight">CHABEX</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="#features" class="hover:text-white transition">Fonctionnalités</a>
+        <a href="#how-it-works" class="hover:text-white transition">Comment ça marche</a>
+        <a href="#pricing" class="hover:text-white transition">Tarifs</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/212762088525?text=Salam%20bghit%20njerrab%20Chabex" target="_blank"
+           class="hidden sm:inline-flex text-sm text-zinc-300 hover:text-white transition px-3 py-2">
+          Démo Live
+        </a>
+        <button onclick="openModal()"
+                class="bg-white text-black text-sm font-semibold px-4 py-2 rounded-lg hover:bg-zinc-200 transition">
+          Essai Gratuit
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden grid-bg">
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-zinc-950/60 to-zinc-950 pointer-events-none"></div>
+
+    <div class="relative max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-14 items-center">
+      <!-- Left Copy -->
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-zinc-800 bg-zinc-900/80 text-xs text-zinc-300 mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Configuration en moins de 2 minutes • Sans carte bancaire
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] mb-6">
+          Votre vendeur WhatsApp IA qui parle <span class="text-zinc-400">Darija 24h/24.</span>
+        </h1>
+
+        <p class="text-zinc-400 text-lg leading-relaxed mb-8 max-w-xl">
+          Chabex répond instantanément aux messages texte et vocaux de vos clients, présente vos produits et enregistre chaque commande automatiquement — même quand vous dormez.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3.5">
+          <button onclick="openModal()"
+                  class="bg-white text-black font-semibold px-6 py-3.5 rounded-xl hover:bg-zinc-200 transition text-center">
+            Démarrer l'essai gratuit (3 jours)
+          </button>
+          <a href="https://wa.me/212762088525?text=Salam%20bghit%20njerrab%20lbot%20dyal%20Chabex" target="_blank"
+             class="border border-zinc-700 bg-zinc-900/70 text-white font-medium px-6 py-3.5 rounded-xl hover:border-zinc-500 transition text-center flex items-center justify-center gap-2">
+            <span>Tester sur WhatsApp</span>
+            <span class="text-zinc-400">→</span>
+          </a>
+        </div>
+
+        <div class="mt-8 flex items-center gap-6 text-xs text-zinc-500">
+          <span>✓ Texte & Vocaux Darija</span>
+          <span>✓ Zéro commande perdue</span>
+          <span>✓ Prêt en 2 min</span>
+        </div>
+      </div>
+
+      <!-- Right Interactive WhatsApp Mockup -->
+      <div class="relative mx-auto w-full max-w-md">
+        <div class="rounded-2xl border border-zinc-800 bg-zinc-900/90 shadow-2xl overflow-hidden">
+          <!-- Phone Header -->
+          <div class="px-4 py-3.5 bg-zinc-950 border-b border-zinc-800 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-white text-black font-display font-bold flex items-center justify-center text-sm">
+                CX
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-white">Votre Boutique • IA</p>
+                <p class="text-xs text-emerald-400">En ligne • Répond en 2s</p>
+              </div>
+            </div>
+            <span class="text-[11px] px-2 py-0.5 rounded bg-zinc-800 text-zinc-300">Auto-Pilot</span>
+          </div>
+
+          <!-- Messages -->
+          <div class="p-4 space-y-3.5 text-sm bg-zinc-950/60">
+            <!-- Client Vocal -->
+            <div class="flex justify-start">
+              <div class="bg-zinc-800 text-zinc-100 rounded-2xl rounded-tl-sm px-3.5 py-2.5 max-w-[85%]">
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="w-5 h-5 rounded-full bg-zinc-700 flex items-center justify-center text-[10px]">▶</span>
+                  <div class="h-1.5 w-28 bg-zinc-600 rounded-full overflow-hidden">
+                    <div class="h-full w-2/3 bg-white"></div>
+                  </div>
+                  <span class="text-[10px] text-zinc-400">0:08</span>
+                </div>
+                <p class="text-xs text-zinc-400 italic">"Salam khouya, bch7al hadak l-hoodie l-k7el o wach kayna livraison l Casa?"</p>
+              </div>
+            </div>
+
+            <!-- Bot Reply -->
+            <div class="flex justify-end">
+              <div class="bg-white text-black rounded-2xl rounded-tr-sm px-3.5 py-2.5 max-w-[85%]">
+                <p>Wa alaykom salam! L-hoodie Oversize Noir dayr <strong>250 DH</strong> o tawsil <strong>fabor</strong> l Casablanca (24h). Bghiti t-commandi? 3tini ghir smiytek, l-3onwan o l-taille.</p>
+                <p class="text-[10px] text-zinc-500 text-right mt-1">23:14 ✓✓</p>
+              </div>
+            </div>
+
+            <!-- Client Order -->
+            <div class="flex justify-start">
+              <div class="bg-zinc-800 text-zinc-100 rounded-2xl rounded-tl-sm px-3.5 py-2.5 max-w-[85%]">
+                <p>Ah taille L, Youssef El Amrani, Maârif Casablanca.</p>
+              </div>
+            </div>
+
+            <!-- Auto-Logged Order Card -->
+            <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3 flex items-center justify-between">
+              <div>
+                <p class="text-xs font-semibold text-emerald-400">✓ Commande enregistrée automatiquement</p>
+                <p class="text-xs text-zinc-300 mt-0.5">Youssef El Amrani • Hoodie Noir (L) • 250 DH</p>
+              </div>
+              <span class="text-[10px] font-mono bg-emerald-500/20 text-emerald-300 px-2 py-1 rounded">DB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-24 border-t border-zinc-900">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="max-w-2xl mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Conçu pour le e-commerce marocain.</h2>
+        <p class="text-zinc-400">Plus besoin de passer vos nuits à répondre aux mêmes questions sur WhatsApp. Chabex gère la vente de A à Z.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/40 hover:border-zinc-700 transition">
+          <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center mb-4 text-lg">🎙️</div>
+          <h3 class="font-bold text-lg mb-2">Comprend les vocaux</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Transcrit et comprend naturellement les messages vocaux en Darija, Arabe et Français.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/40 hover:border-zinc-700 transition">
+          <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center mb-4 text-lg">⚡</div>
+          <h3 class="font-bold text-lg mb-2">Réponse en 3 secondes</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Répond instantanément 24h/24 et 7j/7. Vos clients n'attendent plus et n'achètent pas chez la concurrence.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/40 hover:border-zinc-700 transition">
+          <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center mb-4 text-lg">📦</div>
+          <h3 class="font-bold text-lg mb-2">Commandes automatiques</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Collecte le nom, la ville, l'adresse et le produit puis enregistre la commande directement dans votre tableau.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/40 hover:border-zinc-700 transition">
+          <div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center mb-4 text-lg">🛍️</div>
+          <h3 class="font-bold text-lg mb-2">Votre catalogue à jour</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Modifiez vos prix, stocks et tarifs de livraison à tout moment. L'IA s'adapte immédiatement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works (< 2 min) -->
+  <section id="how-it-works" class="py-24 border-t border-zinc-900 bg-zinc-950">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs uppercase tracking-widest text-zinc-500 font-semibold">Onboarding Express</span>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mt-2 mb-4">Actif en moins de 2 minutes.</h2>
+        <p class="text-zinc-400">Aucune compétence technique requise. Trois étapes simples pour lancer votre assistant.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30">
+          <span class="text-xs font-mono text-zinc-500">01 • 15 secondes</span>
+          <h3 class="font-bold text-xl mt-2 mb-2">Créez votre accès</h3>
+          <p class="text-sm text-zinc-400">Indiquez le nom de votre boutique et votre numéro WhatsApp professionnel.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30">
+          <span class="text-xs font-mono text-zinc-500">02 • 60 secondes</span>
+          <h3 class="font-bold text-xl mt-2 mb-2">Ajoutez vos produits</h3>
+          <p class="text-sm text-zinc-400">Renseignez vos produits, prix et conditions de livraison (COD, délais, villes).</p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30">
+          <span class="text-xs font-mono text-zinc-500">03 • 45 secondes</span>
+          <h3 class="font-bold text-xl mt-2 mb-2">Activez l'IA</h3>
+          <p class="text-sm text-zinc-400">Votre assistant commence à répondre aux clients et enregistrer les commandes automatiquement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-24 border-t border-zinc-900">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Des tarifs simples, sans surprise.</h2>
+        <p class="text-zinc-400">Commencez gratuitement pendant 3 jours. Paiement par virement CIH, CashPlus ou carte.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <!-- Starter -->
+        <div class="p-7 rounded-2xl border border-zinc-800 bg-zinc-900/40 flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-lg">Starter</h3>
+            <p class="text-xs text-zinc-400 mt-1">Pour les boutiques qui démarrent</p>
+            <div class="mt-6 mb-6">
+              <span class="text-4xl font-display font-bold">199 DH</span>
+              <span class="text-zinc-500 text-sm">/ mois</span>
+            </div>
+            <ul class="space-y-3 text-sm text-zinc-300">
+              <li>✓ 1 Numéro WhatsApp</li>
+              <li>✓ Réponses Texte + Vocaux Darija</li>
+              <li>✓ Jusqu'à 500 conversations / mois</li>
+              <li>✓ Enregistrement auto des commandes</li>
+            </ul>
+          </div>
+          <button onclick="openModal('Starter (199 DH/mois)')"
+                  class="mt-8 w-full py-3 rounded-xl border border-zinc-700 hover:bg-zinc-800 font-medium text-sm transition">
+            Essayer 3 jours gratuits
+          </button>
+        </div>
+
+        <!-- Pro -->
+        <div class="p-7 rounded-2xl border-2 border-white bg-zinc-900 flex flex-col justify-between relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-white text-black text-[11px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider">
+            Populaire
+          </span>
+          <div>
+            <h3 class="font-bold text-lg">Pro</h3>
+            <p class="text-xs text-zinc-400 mt-1">Pour les e-commerçants actifs</p>
+            <div class="mt-6 mb-6">
+              <span class="text-4xl font-display font-bold">349 DH</span>
+              <span class="text-zinc-500 text-sm">/ mois</span>
+            </div>
+            <ul class="space-y-3 text-sm text-zinc-200">
+              <li>✓ Tout dans Starter</li>
+              <li>✓ Conversations illimitées</li>
+              <li>✓ Export Google Sheets / Excel</li>
+              <li>✓ Alertes commandes instantanées</li>
+              <li>✓ Support prioritaire WhatsApp</li>
+            </ul>
+          </div>
+          <button onclick="openModal('Pro (349 DH/mois)')"
+                  class="mt-8 w-full py-3 rounded-xl bg-white text-black hover:bg-zinc-200 font-semibold text-sm transition">
+            Démarrer l'essai gratuit
+          </button>
+        </div>
+
+        <!-- Business -->
+        <div class="p-7 rounded-2xl border border-zinc-800 bg-zinc-900/40 flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-lg">Business</h3>
+            <p class="text-xs text-zinc-400 mt-1">Agences & Multi-boutiques</p>
+            <div class="mt-6 mb-6">
+              <span class="text-4xl font-display font-bold">Sur mesure</span>
+            </div>
+            <ul class="space-y-3 text-sm text-zinc-300">
+              <li>✓ Multiples numéros WhatsApp</li>
+              <li>✓ Intégration CRM / Shopify / YouCan</li>
+              <li>✓ Personnalisation avancée de l'IA</li>
+              <li>✓ Accompagnement dédié</li>
+            </ul>
+          </div>
+          <button onclick="openModal('Business')"
+                  class="mt-8 w-full py-3 rounded-xl border border-zinc-700 hover:bg-zinc-800 font-medium text-sm transition">
+            Nous contacter
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-zinc-900 text-sm text-zinc-500">
+    <div class="max-w-6xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-white">CHABEX</span>
+        <span>•</span>
+        <span>chabex.online</span>
+      </div>
+      <p>© 2026 Chabex. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Fast Onboarding Modal (< 2 min) -->
+  <div id="onboardingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="w-full max-w-md rounded-2xl border border-zinc-800 bg-zinc-950 p-6 relative">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-xl">&times;</button>
+
+      <h3 class="font-display font-bold text-2xl mb-1">Activez votre essai gratuit</h3>
+      <p class="text-xs text-zinc-400 mb-6">Remplissez ces 3 champs — votre bot sera prêt en moins de 2 minutes.</p>
+
+      <form onsubmit="submitOnboarding(event)" class="space-y-4">
+        <input type="hidden" id="selectedPlan" value="Essai Gratuit (3 jours)" />
+
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1.5">Nom de votre boutique</label>
+          <input id="storeName" type="text" required placeholder="Ex: Atlas Store"
+                 class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-sm text-white focus:outline-none focus:border-white" />
+        </div>
+
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1.5">Votre produit principal & prix</label>
+          <input id="mainProduct" type="text" required placeholder="Ex: Hoodies Oversize - 250 DH"
+                 class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-sm text-white focus:outline-none focus:border-white" />
+        </div>
+
+        <div>
+          <label class="block text-xs text-zinc-400 mb-1.5">Votre numéro WhatsApp</label>
+          <input id="phone" type="tel" required placeholder="Ex: 06 XX XX XX XX"
+                 class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-sm text-white focus:outline-none focus:border-white" />
+        </div>
+
+        <button type="submit"
+                class="w-full py-3 rounded-xl bg-white text-black font-semibold text-sm hover:bg-zinc-200 transition">
+          Activer mon assistant sur WhatsApp →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('onboardingModal');
+    const planInput = document.getElementById('selectedPlan');
+
+    function openModal(plan = 'Essai Gratuit (3 jours)') {
+      planInput.value = plan;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitOnboarding(e) {
+      e.preventDefault();
+      const store = document.getElementById('storeName').value;
+      const product = document.getElementById('mainProduct').value;
+      const phone = document.getElementById('phone').value;
+      const plan = planInput.value;
+
+      const msg = `Salam Chabex! Bghit n-activi l-bot dyali:%0A- Pack: ${encodeURIComponent(plan)}%0A- Boutique: ${encodeURIComponent(store)}%0A- Produit: ${encodeURIComponent(product)}%0A- WhatsApp: ${encodeURIComponent(phone)}`;
+      window.open(`https://wa.me/212762088525?text=${msg}`, '_blank');
+      closeModal();
+    }
+  </script>
+</body>
+</html>
