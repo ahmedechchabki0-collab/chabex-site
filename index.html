@@ -355,6 +355,9 @@
   </div>
 
   <script>
+    const CHABEX_SB_URL = "https://qwhrpgxaiuoqntleecux.supabase.co";
+    const CHABEX_SB_KEY = "sb_publishable_m9IcijKMyuVbuv7QBCEXGw_Ahbqa43e";
+
     const modal = document.getElementById('onboardingModal');
     const planInput = document.getElementById('selectedPlan');
 
@@ -369,16 +372,39 @@
       modal.classList.remove('flex');
     }
 
+    function saveChabexLead({ full_name, whatsapp, store_name, plan = "trial_3d" }) {
+      return fetch(`${CHABEX_SB_URL}/rest/v1/chabex_leads`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "apikey": CHABEX_SB_KEY,
+          "Authorization": `Bearer ${CHABEX_SB_KEY}`,
+          "Prefer": "return=minimal"
+        },
+        body: JSON.stringify({ full_name, whatsapp, store_name, plan })
+      }).then(async (res) => {
+        if (!res.ok) throw new Error(await res.text());
+      });
+    }
+
     function submitOnboarding(e) {
       e.preventDefault();
-      const store = document.getElementById('storeName').value;
-      const product = document.getElementById('mainProduct').value;
-      const phone = document.getElementById('phone').value;
+      const store = document.getElementById('storeName').value.trim();
+      const product = document.getElementById('mainProduct').value.trim();
+      const phone = document.getElementById('phone').value.trim();
       const plan = planInput.value;
+
+      const leadPromise = saveChabexLead({
+        full_name: store || "Boutique",
+        whatsapp: phone,
+        store_name: store || null,
+        plan
+      }).catch((err) => console.error("Supabase lead error:", err));
 
       const msg = `Salam Chabex! Bghit n-activi l-bot dyali:%0A- Pack: ${encodeURIComponent(plan)}%0A- Boutique: ${encodeURIComponent(store)}%0A- Produit: ${encodeURIComponent(product)}%0A- WhatsApp: ${encodeURIComponent(phone)}`;
       window.open(`https://wa.me/212762088525?text=${msg}`, '_blank');
       closeModal();
+      return leadPromise;
     }
   </script>
 </body>
